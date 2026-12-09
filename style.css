@@ -1,0 +1,446 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Inter, Arial, sans-serif;
+  background: #ffffff;
+  color: #202020;
+}
+
+.team-section {
+  width: min(1100px, 90%);
+  margin: 90px auto;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.team-header {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 35px;
+}
+
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #4190d5;
+  font-weight: 600;
+}
+
+.team-header h1 {
+  font-size: clamp(28px, 4vw, 44px);
+  font-weight: 600;
+  letter-spacing: -1.5px;
+  margin: 15px 0;
+}
+
+.team-header p {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* =========================
+   HERO IMAGE
+========================= */
+
+.team-hero {
+  position: relative;
+  height: 360px;
+  width: 100%;
+  border-radius: 18px;
+  overflow: hidden;
+  margin-bottom: 32px;
+}
+
+.team-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s ease;
+}
+
+.team-hero:hover img {
+  transform: scale(1.03);
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.48),
+    transparent 60%
+  );
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 30px;
+  color: white;
+}
+
+.hero-overlay span {
+  font-size: clamp(20px, 3vw, 32px);
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* =========================
+   TEAM GRID
+========================= */
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* =========================
+   TEAM CARD
+========================= */
+
+.team-card {
+  background: #e6e6e6;
+  border: 1px solid #e6e6e6;
+  border-radius: 14px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 35px rgba(30, 30, 50, 0.08);
+}
+
+/* Member image */
+
+.member-image {
+  width: 100%;
+  height: 260px;
+  overflow: hidden;
+  background: #eee;
+}
+
+.member-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.team-card:hover .member-image img {
+  transform: scale(1.05);
+}
+
+/* Member content */
+
+.member-info {
+  padding: 20px;
+}
+
+.member-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.member-top h3 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.role {
+  font-size: 11px;
+  color: #7d6aca;
+  text-align: right;
+}
+
+.member-info p {
+  color: #777;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 13px 0 18px;
+}
+
+.instagram-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: #756b9b;
+  border: 1px solid #e8e4f0;
+  border-radius: 8px;
+  padding: 9px 12px;
+  font-size: 12px;
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+
+.instagram-button svg {
+  width: 16px;
+  height: 16px;
+}
+
+.instagram-button .arrow {
+  transition: transform 0.25s ease;
+}
+
+.instagram-button:hover {
+  color: #fff;
+  background: #8275a9;
+  border-color: #8275a9;
+  transform: translateY(-2px);
+}
+
+.instagram-button:hover .arrow {
+  transform: translate(2px, -2px);
+}
+
+.member-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.member-links a {
+  white-space: nowrap;
+}
+
+.spotify-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: #48845c;
+  border: 1px solid #e1e9e2;
+  border-radius: 8px;
+  padding: 9px 12px;
+  font-size: 12px;
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+
+.spotify-icon {
+  font-size: 15px;
+  line-height: 1;
+}
+
+.spotify-button .arrow {
+  transition: transform 0.25s ease;
+}
+
+.spotify-button:hover {
+  background: #1db954;
+  color: #ffffff;
+  border-color: #1db954;
+  transform: translateY(-2px);
+}
+
+.spotify-button:hover .arrow {
+  transform: translate(2px, -2px);
+}
+
+.member-links .instagram-button {
+  margin: 0;
+}
+
+/* =========================
+   RESPONSIVE TABLET
+========================= */
+
+@media (max-width: 900px) {
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .team-hero {
+    height: 300px;
+  }
+}
+
+
+@media (max-width: 600px) {
+  .team-section {
+    width: 90%;
+    margin: 55px auto;
+  }
+
+  .team-header h1 {
+    font-size: 30px;
+  }
+
+  .team-header p {
+    font-size: 13px;
+  }
+
+  .team-hero {
+    height: 220px;
+    border-radius: 12px;
+  }
+
+  .hero-overlay {
+    padding: 20px;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .member-image {
+    height: 280px;
+  }
+
+  .member-info {
+    padding: 18px;
+  }
+}
+
+
+/* =========================
+   VEORYTA DECORATIONS
+   SOFT BLUE / DREAMY
+========================= */
+
+.team-section {
+  position: relative;
+  overflow: visible;
+
+  /* warna dekorasi */
+  --decor-blue: #A8BED2;
+  --decor-dark: #6D879F;
+  --decor-light: #C9D8E6;
+}
+
+/* semua dekorasi */
+.decor {
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+  user-select: none;
+}
+
+.decor svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* bintang kilau - kanan atas */
+.decor-sparkle {
+  width: 42px;
+  height: 42px;
+  top: 145px;
+  right: 55px;
+  color: var(--decor-dark);
+
+  animation: sparkle 4s ease-in-out infinite;
+}
+
+/* bintang outline - kiri */
+.decor-star {
+  width: 60px;
+  height: 60px;
+  top: 205px;
+  left: 65px;
+  color: var(--decor-blue);
+
+  transform: rotate(-12deg);
+  animation: float 5s ease-in-out infinite;
+}
+
+/* bunga outline - kanan bawah foto */
+.decor-flower {
+  width: 68px;
+  height: 68px;
+  right: 80px;
+  bottom: 100px;
+  color: var(--decor-dark);
+
+  animation: float 5.5s ease-in-out infinite;
+}
+
+/* garis doodle - pojok kiri bawah */
+.decor-wave {
+  width: 160px;
+  height: 90px;
+  left: -35px;
+  bottom: 5px;
+  color: var(--decor-blue);
+
+  opacity: 0.85;
+}
+
+/* burst lines - kiri dekat foto */
+.decor-burst {
+  width: 65px;
+  height: 65px;
+  top: 280px;
+  left: 165px;
+  color: var(--decor-dark);
+
+  animation: float 4s ease-in-out infinite;
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes sparkle {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(0.85) rotate(0deg);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.12) rotate(15deg);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+  .decor-sparkle {
+    width: 28px;
+    height: 28px;
+    top: 160px;
+    right: 15px;
+  }
+
+  .decor-star {
+    width: 40px;
+    height: 40px;
+    top: 240px;
+    left: 5px;
+  }
+}
+
+@media (max-width: 480px) {
+  .decor-star {
+    top: 290px;
+  }
+}
+
